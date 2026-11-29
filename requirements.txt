@@ -1,0 +1,6 @@
+streamlit
+urlextract
+pandas
+matplotlib
+wordcloud
+emoji
